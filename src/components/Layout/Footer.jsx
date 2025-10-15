@@ -25,7 +25,7 @@ const Footer = () => {
     },
     {
       icon: Mail,
-      href: "mailto:jitendra.singh.pal@example.com",
+      href: "mailto:jitendrapal.pal@gmail.com",
       label: "Email",
     },
   ];
@@ -97,10 +97,10 @@ const Footer = () => {
             <div className="space-y-2 text-gray-400">
               <p>Ready to discuss your next project?</p>
               <a
-                href="mailto:your.email@example.com"
+                href="mailto:jitendrapal.pal@gmail.com"
                 className="text-primary-400 hover:text-primary-300 transition-colors duration-300 font-medium"
               >
-                your.email@example.com
+                jitendrapal.pal@gmail.com
               </a>
             </div>
             <motion.button

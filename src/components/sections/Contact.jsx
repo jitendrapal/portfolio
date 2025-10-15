@@ -23,14 +23,14 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "jitendra.singh.pal@example.com",
-      href: "mailto:jitendra.singh.pal@example.com",
+      value: "jitendrapal.pal@gmail.com",
+      href: "mailto:jitendrapal.pal@gmail.com",
     },
     {
       icon: Phone,
       label: "Phone",
-      value: "+31 (0) 6 12345678",
-      href: "tel:+31612345678",
+      value: "+31 6 83078160",
+      href: "tel:+31683078160",
     },
     {
       icon: MapPin,

@@ -11,7 +11,7 @@ const About = () => {
 
   const experiences = [
     {
-      title: "Lead Developer - Java 17 & Spring Security & Azure & OAuth2.0",
+      title: "Lead Developer",
       company: "ABN AMRO Bank N.V.",
       period: "May 2022 - Present (3 years 6 months)",
       location: "Amsterdam, North Holland, Netherlands",

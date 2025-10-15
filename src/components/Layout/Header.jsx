@@ -35,7 +35,7 @@ const Header = () => {
     },
     {
       icon: Mail,
-      href: "mailto:jitendra.singh.pal@example.com",
+      href: "mailto:jitendrapal.pal@gmail.com",
       label: "Email",
     },
   ];
